@@ -61,11 +61,11 @@ The system supports operations such as:
 ## Design Approach
 The project is structured around two core components:
 
-### Account Class
-Handles account operations and transaction tracking.
+### #Account Class
+* Handles account operations and transaction tracking.
 
-### Bank System
-Manages multiple accounts and controls system-level operations.
+### #Bank System
+* Manages multiple accounts and controls system-level operations.
 
 ---
 ## Learning Outcomes
