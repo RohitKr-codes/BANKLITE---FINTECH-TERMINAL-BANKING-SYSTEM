@@ -38,8 +38,9 @@ banklite-fintech-terminal
 #### Install Python, then run:
 ```
 python banklite_fintech_terminal.py
-```
 The banking terminal will start in the console.
+```
+
 ---
 #### Example Operations
 The system supports operations such as:
